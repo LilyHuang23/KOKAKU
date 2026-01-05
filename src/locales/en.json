@@ -1,0 +1,125 @@
+{
+    "nav": {
+        "home": "Home",
+        "products": "Products",
+        "cart": "Cart",
+        "login": "Login",
+        "logout": "Logout",
+        "profile": "Profile",
+        "orders": "Orders",
+        "admin": "Admin"
+    },
+    "home": {
+        "hero": {
+            "title": "KOKAKU",
+            "subtitle": "Delightful Japanese Desserts & Bakery",
+            "cta": "Explore Products"
+        },
+        "featured": "Featured Products",
+        "about": {
+            "title": "About KOKAKU",
+            "description": "We are dedicated to providing the finest Japanese-style desserts and baked goods. Each product is crafted with care to bring you delicious enjoyment."
+        }
+    },
+    "products": {
+        "title": "All Products",
+        "search": "Search products",
+        "filter": "Filter",
+        "categories": {
+            "all": "All",
+            "bread": "Bread",
+            "dessert": "Dessert",
+            "cake": "Cake",
+            "pastry": "Pastry"
+        },
+        "addToCart": "Add to Cart",
+        "outOfStock": "Out of Stock"
+    },
+    "cart": {
+        "title": "Shopping Cart",
+        "empty": "Your cart is empty",
+        "item": "Item",
+        "price": "Price",
+        "quantity": "Quantity",
+        "total": "Total",
+        "checkout": "Checkout",
+        "continueShopping": "Continue Shopping"
+    },
+    "checkout": {
+        "title": "Checkout",
+        "shippingInfo": "Shipping Information",
+        "paymentMethod": "Payment Method",
+        "orderSummary": "Order Summary",
+        "placeOrder": "Place Order",
+        "name": "Name",
+        "phone": "Phone",
+        "address": "Address",
+        "email": "Email"
+    },
+    "auth": {
+        "login": "Login",
+        "register": "Register",
+        "email": "Email",
+        "password": "Password",
+        "forgotPassword": "Forgot password?",
+        "noAccount": "Don't have an account?",
+        "hasAccount": "Already have an account?",
+        "loginWith": "Login with {provider}",
+        "google": "Google",
+        "facebook": "Facebook",
+        "line": "LINE"
+    },
+    "profile": {
+        "title": "Profile",
+        "updateInfo": "Update Information",
+        "changePassword": "Change Password"
+    },
+    "orders": {
+        "title": "My Orders",
+        "orderNumber": "Order Number",
+        "date": "Date",
+        "status": "Status",
+        "total": "Total",
+        "viewDetails": "View Details",
+        "statuses": {
+            "pending": "Pending",
+            "processing": "Processing",
+            "shipped": "Shipped",
+            "delivered": "Delivered",
+            "cancelled": "Cancelled"
+        }
+    },
+    "admin": {
+        "dashboard": "Dashboard",
+        "products": "Product Management",
+        "orders": "Order Management",
+        "addProduct": "Add Product",
+        "editProduct": "Edit Product",
+        "deleteProduct": "Delete Product",
+        "productName": "Product Name",
+        "category": "Category",
+        "description": "Description",
+        "price": "Price",
+        "stock": "Stock",
+        "image": "Image",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "updateStatus": "Update Status"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "delete": "Delete",
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "back": "Back",
+        "search": "Search",
+        "filter": "Filter",
+        "sort": "Sort",
+        "currency": "$"
+    }
+}

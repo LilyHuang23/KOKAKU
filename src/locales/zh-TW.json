@@ -1,0 +1,125 @@
+{
+    "nav": {
+        "home": "首頁",
+        "products": "產品",
+        "cart": "購物車",
+        "login": "登入",
+        "logout": "登出",
+        "profile": "個人資料",
+        "orders": "訂單",
+        "admin": "後台管理"
+    },
+    "home": {
+        "hero": {
+            "title": "KOKAKU",
+            "subtitle": "日式甜點與烘焙的美味時光",
+            "cta": "探索商品"
+        },
+        "featured": "精選商品",
+        "about": {
+            "title": "關於 KOKAKU",
+            "description": "我們致力於提供最優質的日式甜點與烘焙商品，每一個產品都是用心製作，為您帶來美味的享受。"
+        }
+    },
+    "products": {
+        "title": "所有商品",
+        "search": "搜尋商品",
+        "filter": "篩選",
+        "categories": {
+            "all": "全部",
+            "bread": "麵包",
+            "dessert": "甜點",
+            "cake": "蛋糕",
+            "pastry": "糕點"
+        },
+        "addToCart": "加入購物車",
+        "outOfStock": "已售完"
+    },
+    "cart": {
+        "title": "購物車",
+        "empty": "購物車是空的",
+        "item": "商品",
+        "price": "價格",
+        "quantity": "數量",
+        "total": "總計",
+        "checkout": "結帳",
+        "continueShopping": "繼續購物"
+    },
+    "checkout": {
+        "title": "結帳",
+        "shippingInfo": "配送資訊",
+        "paymentMethod": "付款方式",
+        "orderSummary": "訂單摘要",
+        "placeOrder": "確認訂單",
+        "name": "姓名",
+        "phone": "電話",
+        "address": "地址",
+        "email": "電子郵件"
+    },
+    "auth": {
+        "login": "登入",
+        "register": "註冊",
+        "email": "電子郵件",
+        "password": "密碼",
+        "forgotPassword": "忘記密碼？",
+        "noAccount": "還沒有帳號？",
+        "hasAccount": "已有帳號？",
+        "loginWith": "使用 {provider} 登入",
+        "google": "Google",
+        "facebook": "Facebook",
+        "line": "LINE"
+    },
+    "profile": {
+        "title": "個人資料",
+        "updateInfo": "更新資訊",
+        "changePassword": "變更密碼"
+    },
+    "orders": {
+        "title": "我的訂單",
+        "orderNumber": "訂單編號",
+        "date": "日期",
+        "status": "狀態",
+        "total": "總金額",
+        "viewDetails": "查看詳情",
+        "statuses": {
+            "pending": "待處理",
+            "processing": "處理中",
+            "shipped": "已出貨",
+            "delivered": "已送達",
+            "cancelled": "已取消"
+        }
+    },
+    "admin": {
+        "dashboard": "儀表板",
+        "products": "商品管理",
+        "orders": "訂單管理",
+        "addProduct": "新增商品",
+        "editProduct": "編輯商品",
+        "deleteProduct": "刪除商品",
+        "productName": "商品名稱",
+        "category": "分類",
+        "description": "描述",
+        "price": "價格",
+        "stock": "庫存",
+        "image": "圖片",
+        "save": "儲存",
+        "cancel": "取消",
+        "confirm": "確認",
+        "updateStatus": "更新狀態"
+    },
+    "common": {
+        "loading": "載入中...",
+        "error": "發生錯誤",
+        "success": "成功",
+        "delete": "刪除",
+        "edit": "編輯",
+        "save": "儲存",
+        "cancel": "取消",
+        "confirm": "確認",
+        "back": "返回",
+        "search": "搜尋",
+        "filter": "篩選",
+        "sort": "排序",
+        "currency": "NT$"
+    }
+}
