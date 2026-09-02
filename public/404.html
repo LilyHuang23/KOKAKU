@@ -1,0 +1,27 @@
+<!doctype html>
+<!--
+  GitHub Pages 是純靜態託管，沒有 server-side rewrite。
+  當使用者直接開啟或重新整理 /products、/cart 這種子路徑時，
+  GitHub Pages 會回傳這個 404.html。這裡把目前路徑編碼後導回
+  index.html，再由 index.html 裡的還原腳本把路徑還原，
+  讓 Vue Router (history 模式) 接手渲染正確頁面。
+  參考: https://github.com/rafgraph/spa-github-pages
+-->
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KOKAKU</title>
+    <script>
+      var pathSegmentsToKeep = 1 // /KOKAKU/ 這一段要保留
+      var l = window.location
+      l.replace(
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+        l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+        l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+        l.hash
+      )
+    </script>
+  </head>
+  <body></body>
+</html>

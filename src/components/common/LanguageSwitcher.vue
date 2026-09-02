@@ -1,7 +1,7 @@
 <template>
   <el-dropdown @command="changeLanguage">
     <span class="language-switcher">
-      <el-icon><Globe /></el-icon>
+      <el-icon><Connection /></el-icon>
       <span class="current-lang">{{ currentLangLabel }}</span>
     </span>
     <template #dropdown>
@@ -16,7 +16,7 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { Globe } from '@element-plus/icons-vue'
+import { Connection } from '@element-plus/icons-vue'
 
 const { locale } = useI18n()
 
